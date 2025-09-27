@@ -1,0 +1,4 @@
+data/raw/health_transactions.json filter=lfs diff=lfs merge=lfs -text
+data/raw/social_registry.json filter=lfs diff=lfs merge=lfs -text
+*.json filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
